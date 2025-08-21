@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Fishing Bio & Favorite Spots</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Fishing Bio</h1>
+    <p class="tagline">Walleye & Bass Enthusiast • MN & WI Waters</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Kyle. I love chasing <strong>Walleye</strong> and <strong>Smallmouth Bass</strong> across Minnesota and Wisconsin. 
+        This page is a simple place to keep my notes, favorite lakes, and gear that’s been working for me.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Favorite Lakes & Notes</h2>
+      <div class="controls">
+        <input id="search" type="text" placeholder="Search lakes, species, season, notes…" />
+      </div>
+
+      <div class="table-wrap">
+        <table id="lakesTable">
+          <thead>
+            <tr>
+              <th data-key="lake">Lake</th>
+              <th data-key="state">State</th>
+              <th data-key="species">Best Species</th>
+              <th data-key="season">Best Season</th>
+              <th data-key="notes">Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Rows are added by script.js -->
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">Tip: Click a column header to sort. Use the search box to filter.</p>
+    </section>
+
+    <section class="card">
+      <h2>Top 10 Lures (for me)</h2>
+      <ol class="lures">
+        <li>1/4 oz jig + fathead (walleye)</li>
+        <li>Shad Rap #5 (walleye)</li>
+        <li>Ned rig (smallmouth)</li>
+        <li>Texas-rigged senko (largemouth)</li>
+        <li>Spinnerbait, white/chartreuse (largemouth)</li>
+        <li>Drop shot, 3&quot; minnow (smallmouth)</li>
+        <li>Jerkbait suspending, 110 size (smallmouth)</li>
+        <li>Chatterbait 3/8 oz with swimbait trailer (largemouth)</li>
+        <li>Slip bobber + leech (walleye)</li>
+        <li>Hair jig 1/8 oz (walleye/smallmouth)</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> My Fishing Notes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
